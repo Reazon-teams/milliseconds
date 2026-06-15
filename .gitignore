@@ -1,0 +1,21 @@
+# Root gitignore
+.DS_Store
+*.log
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/*.log
+
+# Flutter
+flutter/.dart_tool/
+flutter/.flutter-plugins-dependencies
+flutter/.pub-cache/
+flutter/.pub/
+flutter/build/
+flutter/.idea/
+flutter/*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db

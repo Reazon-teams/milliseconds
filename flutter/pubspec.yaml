@@ -1,0 +1,35 @@
+name: time_safe_planner
+description: "타임-세이프 로컬 투어 플래너 — 군 장병·면회객 전용 스마트 외출 코스 플래너"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  # Pretendard를 정확히 쓰려면 assets/fonts/에 폰트를 넣고 아래 주석을 해제하세요.
+  # 기본 빌드는 google_fonts의 Noto Sans KR로 동작합니다.
+  # fonts:
+  #   - family: Pretendard
+  #     fonts:
+  #       - asset: assets/fonts/Pretendard-Regular.otf
+  #       - asset: assets/fonts/Pretendard-Medium.otf
+  #         weight: 500
+  #       - asset: assets/fonts/Pretendard-SemiBold.otf
+  #         weight: 600
+  #       - asset: assets/fonts/Pretendard-Bold.otf
+  #         weight: 700
+  #       - asset: assets/fonts/Pretendard-ExtraBold.otf
+  #         weight: 800

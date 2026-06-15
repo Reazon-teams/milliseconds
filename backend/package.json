@@ -1,0 +1,23 @@
+{
+  "name": "time-safe-planner-backend",
+  "version": "1.0.0",
+  "description": "타임-세이프 로컬 투어 플래너 백엔드 — 공공데이터 API 프록시 + Gemini 코스 큐레이션",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "morgan": "^1.10.0",
+    "node-cache": "^5.1.2"
+  }
+}
